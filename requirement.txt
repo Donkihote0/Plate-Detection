@@ -1,0 +1,8 @@
+ultralytics
+os
+easyocr
+cv2
+numpy
+PIL
+time
+re
